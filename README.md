@@ -1,20 +1,18 @@
-<h1 align="center">Hello 👋, I'm Mika</h1>
+<h1 align="center">Hello 👋, I'm Mikhail</h1>
 <h3 align="center">A student from Tbilisi, Georgia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=grigoryan-m&label=Profile%20views&color=0e75b6&style=flat" alt="grigoryan-m" /> </p>
 
-- 🚀 I'm the backend developer for [Voeemsog](https://voeemsog.com) (Spring boot)
+- My stack right now is Java + Spring boot, but I'm open for learning new languages and technologies 
 
-- ✨ Portfolio repositories:  
-  [Pascal's Triangle using Binary Tree](https://github.com/grigoryan-m/PascalTriangle)
+- Portfolio repositories:  
+  [Legacy java backend for Voeemsog](https://github.com/waldm4rk/voeemsog-backend-new)
 
-- 🔨 I’m currently learning [Spring Security](https://docs.spring.io/spring-security/reference/)
+- All of my projects are available [here](https://github.com/grigoryan-m?tab=repositories)
 
-- 👨‍💻 All of my projects are available [here](https://github.com/grigoryan-m?tab=repositories)
+- How to reach me: **waldm4rk@gmail.com**
 
-- 📫 How to reach me: **waldm4rk@gmail.com**
-
-- ⚡ Looking for a job as junior java developer in Tbilisi or remotely
+- Looking for a job as junior java developer in Tbilisi or remotely
 
 <!-- <h3 align="left">Connect with me:</h3>
 <p align="left">
