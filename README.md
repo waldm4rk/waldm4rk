@@ -1,23 +1,80 @@
-<h1 align="center">Hello 👋, I'm Mikhail</h1>
-<h3 align="center">A student from Tbilisi, Georgia</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=grigoryan-m&label=Profile%20views&color=0e75b6&style=flat" alt="grigoryan-m" /> </p>
+# MIKHAIL GRIGORYAN
 
-- My stack right now is Java + Spring boot, but I'm open for learning new languages and technologies 
+`BACKEND DEVELOPER` · `SYSTEMS ENTHUSIAST` · `TBILISI, GEORGIA`
 
-- Portfolio repositories:  
-  [Legacy java backend for Voeemsog](https://github.com/waldm4rk/voeemsog-backend-new)
+<br>
 
-- All of my projects are available [here](https://github.com/grigoryan-m?tab=repositories)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=Java+%2F+Spring+Boot+%2F+Distributed+Systems" alt="Typing SVG" />
 
-- How to reach me: **waldm4rk@gmail.com**
+<br>
 
-- Looking for a job as junior java developer in Tbilisi or remotely
+[![Email](https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waldm4rk@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/grigoryan-m)
 
-<!-- <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/grigoryan-m" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="grigoryan-m" height="30" width="40" /></a>
-</p> -->
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>  <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> </p>
+---
+
+### `> whoami`
+
+I'm Mikhail, an Information Technology student at Georgian Technical University, currently focused on **Java backend development**.
+
+I enjoy understanding how software works beneath the surface — from designing REST APIs to exploring distributed systems and infrastructure.
+
+I believe the best way to learn something is to build it.
+
+- Based in **Tbilisi, Georgia**
+- Currently exploring **distributed systems & infrastructure**
+- Interested in **backend architecture, networking and low-level concepts**
+- Open to **Junior Java Developer** opportunities — remote or in Tbilisi
+
+### `> tech --stack`
+
+**Core**
+
+![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
+![Maven](https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=C71A36)
+![Neovim](https://img.shields.io/badge/Neovim-161B22?style=flat-square&logo=neovim&logoColor=57A143)
+
+### `> ls projects/`
+
+**01 / Vanta — Mini Container Orchestrator**
+
+A personal exploration of distributed systems, inspired by Kubernetes.
+
+`Java` `Spring Boot` `Distributed Systems` `In Progress`
+
+**02 / Voeemsog — Backend API**
+
+A Java backend project focused on REST APIs, data persistence and application architecture.
+
+`Java` `Spring Boot` `PostgreSQL`
+
+[View repository ↗](https://github.com/waldm4rk/voeemsog-backend-new)
+
+<br>
+
+[Explore all repositories ↗](https://github.com/waldm4rk?tab=repositories)
+
+### `> git status`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=waldm4rk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e&icon_color=58a6ff" alt="GitHub Stats" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waldm4rk&layout=compact&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=8b949e" alt="Top Languages" />
+
+</div>
