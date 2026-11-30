@@ -11,7 +11,7 @@
 <br>
 
 [![Email](https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waldm4rk@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/grigoryan-m)
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waldm4rk)
 
 </div>
 
