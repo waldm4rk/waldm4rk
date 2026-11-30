@@ -4,8 +4,6 @@
 
 `BACKEND DEVELOPER` · `SYSTEMS ENTHUSIAST` · `TBILISI, GEORGIA`
 
-<br>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=Java+%2F+Spring+Boot+%2F+Distributed+Systems" alt="Typing SVG" />
 
 <br>
